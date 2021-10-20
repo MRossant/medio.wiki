@@ -15,6 +15,6 @@
 7. Likes (1 day)
 + User will be able to like a story
 
-**Bonus**: Topics/categories
-**Bonus**: Bookmarks
+8. **Bonus**: Topics/categories
+9. **Bonus**: Bookmarks
 
