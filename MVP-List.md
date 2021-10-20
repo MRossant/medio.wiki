@@ -1,5 +1,3 @@
-# MVP List
-
 + Hosting on Heroku
 Deploying a live server on Heroku
 + User Authentication
