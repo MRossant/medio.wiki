@@ -1,16 +1,20 @@
-+ Hosting on Heroku
-Deploying a live server on Heroku
-+ User Authentication
-Sign up/login/delete user
-+ Production README
-+ Stories
-Creating/deleting/updating articles when logged in
-+ Responses
-Allowing other users to comment on other users' posts
-+ Follows and Feed
-Allowing user to follow other users and generating a feed of stories based on who the user is following
-+ Likes
-User will be able to like a story
-+ **Bonus**: Topics/categories
-+ **Bonus**: Bookmarks
+1. Hosting on Heroku (0.5 days)
++ Deploying the app to Heroku to get a live server running.
+2. Production README (1 day)
+3. User Authentication (2 days)
++ New account creation
++ Login as user
++ Login as demo user
+4. Stories (2 days)
++ Let users create, delete and update articles when logged in
+5. Responses (2 days)
++ Allowing for responses/comments on stories
+6. Follows and Feed (2 days)
++ Allowing the user to follow other users
++ Generate a feed of stories based on who the user is following
+7. Likes (1 day)
++ User will be able to like a story
+
+**Bonus**: Topics/categories
+**Bonus**: Bookmarks
 
