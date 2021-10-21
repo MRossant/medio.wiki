@@ -48,5 +48,22 @@
 + `author_id` belongs to `users`
 + `parent_story_id` belongs to `stories`
 
+# `claps`
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, primary key          |
+| `clapper_id`        | integer   | not null, indexed, foreign key |
+| `clapped_item_id`   | integer   | not null, indexed, foreign key |
+| `clapped_item_type` | string    | not null, indexed              |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
++ index on `clapper_id`
++ index on `clapper_item_id`
++ index on `clapped_item_type`
++ `clapper_id` belongs to `users`
++ `clapped_item_id` belongs to either `stories` or `responses`
++ `clapped_item_type` can be either "response" or "story"
+
 
 
