@@ -29,8 +29,24 @@
 | `updated_at` | datetime  | not null                       |
 
 + index on `author_id`
-+ `author_id` belongs to `user`
++ `author_id` belongs to `users`
 
+# `responses`
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `body`               | text      | not null                       |
+| `responder_id`       | integer   | not null, indexed, foreign key |
+| `parent_story_id`    | integer   | not null, indexed, foreign key |
+| `parent_response_id` | integer   | indexed, foreign key           |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ index on `responder_id`
++ index on `parent_story_id`
++ index on `parent_response_id`
++ `author_id` belongs to `users`
++ `parent_story_id` belongs to `stories`
 
 
 
