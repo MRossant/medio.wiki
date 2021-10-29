@@ -1,16 +1,16 @@
 # Frontend Components:
 + Root
-* App
-* * Nav Header
-* * * Nav Links
-* * Main Component
+  * App
+    * Nav Header
+      * Nav Links
+    * [Main Component]
 
 # When Logged Out:
 + `/`
-* * Nav Header
-* * * Nav Links
-* * * * Sign in
-* * * Main Component
+  * `Nav Header`
+    * `Nav Links`
+      * Sign in (modal)
+    * [Main Component]
 * * * * Trending Stories
 * *  `/stories/:storyId`
 * * * Main Component
