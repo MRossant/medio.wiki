@@ -79,5 +79,21 @@
 + `bookmarker_id` belongs to `users`
 + `bookmarked_story_id` belongs to `stories`
 
+# `follows`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `follower_id` | integer   | not null, indexed, foreign key |
+| `followed_id` | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
++ index on `follower_id`
++ index on `followed_id`
++ `follower_id` belongs to `users`
++ `followed_id` belongs to `users`
+
+
+
 
 
