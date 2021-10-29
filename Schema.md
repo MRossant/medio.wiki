@@ -45,7 +45,7 @@
 + index on `responder_id`
 + index on `parent_story_id`
 + index on `parent_response_id`
-+ `author_id` belongs to `users`
++ `responder_id` belongs to `users`
 + `parent_story_id` belongs to `stories`
 
 # `claps`
