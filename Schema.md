@@ -65,5 +65,19 @@
 + `clapped_item_id` belongs to either `stories` or `responses`
 + `clapped_item_type` can be either "response" or "story"
 
+# `bookmarks`
+| column name           | data type | details                        |
+|-----------------------|-----------|--------------------------------|
+| `id`                  | integer   | not null, primary key          |
+| `bookmarker_id`       | integer   | not null, indexed, foreign key |
+| `bookmarked_story_id` | integer   | not null, indexed, foreign key |
+| `created_at`          | datetime  | not null                       |
+| `updated_at`          | datetime  | not null                       |
+
++ index on `bookmarker_id`
++ index on `bookmarked_story_id`
++ `bookmarker_id` belongs to `users`
++ `bookmarked_story_id` belongs to `stories`
+
 
 
