@@ -4,7 +4,7 @@
 # 2. User Authentication and Splash page (2 days)
 + Splash page will allow the user to log in or sign up. If the user is already logged in, the landing page will include recent articles from users they follow. If no user is logged in, it will include a few trending stories.
 + Logged in users can publish a story by clicking on "Write on Medium" at the bottom of the landing page. They can also click on their profile to see a modal with links mainly to "Write a story" and "Stories", which takes the user to the stories index, a list with all the stories that user wrote. 
-+ To create a new account, users will need to provide a full name, a unique handle, a unique email and a password. Invalid parameter will cause an error message to render.
++ To create a new account, users will need to provide a full name, a unique handle, a unique email and a password. Invalid parameters will cause an error message to render.
 
 # 3. Stories (2 days)
 + Logged in users can write stories, comment on stories, clap (like) on stories and bookmark other users' stories. Users can also view their own stories on the user's show page.
