@@ -40,15 +40,15 @@
            id: 1,
            body: "That's one helluva story!",
            responderId: 26,
-           parent_story_id: 1
+           parentStoryId: 1
         }
     },
     claps: {
         1: {
            id: 1,
-           clapper_id: 12,
-           clapped_item_id: 1,
-           clapped_item_type: "story"
+           clapperId: 12,
+           clappedItemId: 1,
+           clappedItemType: "story"
         }
     }
   },
