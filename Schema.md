@@ -5,7 +5,7 @@
 |-------------------|-----------|--------------------------------------|
 | `id`              | integer   | not null, primary key                |
 | `email`           | string    | not null, indexed, unique            |
-| `name`            | string    | not null, indexed                    |
+| `full_name`            | string    | not null, indexed                    |
 | `handle`          | string    | not null, indexed, unique, limit: 15 |
 | `bio`             | text      |                                      |
 | `password_digest` | string    | not null                             |
