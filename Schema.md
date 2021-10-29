@@ -47,6 +47,7 @@
 + index on `parent_response_id`
 + `responder_id` belongs to `users`
 + `parent_story_id` belongs to `stories`
++ `parent_reponse_id` belongs to `responses`
 
 # `claps`
 | column name         | data type | details                        |
