@@ -7,13 +7,13 @@
 + To create a new account, users will need to provide a full name, a unique handle, a unique email and a password. Invalid parameters will cause an error message to render.
 
 # 3. Stories (2 days)
-+ Logged in users can write stories, comment on stories, clap (like) on stories and bookmark other users' stories. Users can also view their own stories on the user's show page.
++ Logged in users can write stories, comment on stories, clap (like) a story and bookmark other users' stories. Users can also view their own stories on the user's show page.
 + Logged out users can view other users' stories and search for stories.
 
 # 4. Responses and Bookmarks (2 days)
 + Users can bookmark other users' stories and see who bookmarked their stories.
 + Bookmarked stories will be shown under the "Reading List" tab on the profile modal. 
-+ Users can view responses on their own stories, respond to other stories and the associated author to those responses.
++ Users can view responses on their own stories, respond to other stories and the associated authors to those responses.
 
 # 5. Follows and Feed (2 days)
 + Users can follow other users and see their stories on the home page.
