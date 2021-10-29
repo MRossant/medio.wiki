@@ -11,39 +11,54 @@
     * `Nav Links`
       * Sign in (modal)
     * [Main Component]
-* * * * Trending Stories
-* *  `/stories/:storyId`
-* * * Main Component
-* * * * Title
-* * * * Body
-* * * * Responses
-* * * * Claps
-* * `/users/:userId`
-* * * Main Component
-* * * * Stories
+      * `storyTrendingIndexContainer`
+        * 4 Trending Stories
+
+  *  `/stories/:storyId`
+     * [Main Component]
+       * Title
+       * Body
+       * `clapIndex`(modal)
+       * `reponseIndex` (modal)
+  * `users/:userId`
+    * [Main Component]
+      * storyIndex
+    * `/users/:userId/about`
+      * redirect to user's about page
 
 # When Logged In:
 + `/`
-* * Main Component
-* * * storiesIndexContainer
-* * * * storiesIndex
-* * `Side Nav`
-* * * navigation links
+  * `Side Nav`
+    * navigation links
+  * [Main Component]
+    * `storyIndexContainer`
+      * `storyIndex`
+    * `followedWritersStoryIndex`
 * `/users/:userId`
-* * Main Component
-* * * Stories
+  * [Main Component]
+    * `storyIndex`
+  * `/users/:userId/about`
+  * redirect to user's about page
 * `stories/:storyId`
-* * Main Component
-* * * title
-* * * body
-* * * responses
-* * * claps
+  * [Main Component]
+    * title
+    * body
+    * `clapIndex`(modal)
+    * `reponseIndex` (modal)
 * `/stories/create`
-* * post story button
-* * Main Component
-* * * Story Form
-* * * * title
-* * * * body
+  * post story button
+  * [Main Component]
+    * `storyForm`
+      * title
+      * body
+    * `storyPreviewShow` (modal)
+
+# Modals:
+* Sign in
+* responseIndex
+* clapIndex
+* storyPreviewShow
+
 
 
 
