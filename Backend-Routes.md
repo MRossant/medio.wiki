@@ -9,7 +9,7 @@
 + `DELETE` `/api/session` - Ends a user's session by removing their unique session token. This will log out the user. 
 
 ## `users`
-+ `GET` `/api/users/:user_id` - redirects to the logged in user's show page, displaying their name, follower count and stories. 
++ `GET` `/api/users/:user_id` - return user's information.
 + `POST` `/api/users/` - creates a new user and redirects to their home feed.
 + `PATCH` `/api/users/:user_id` - redirect to the logged in user's show page, allowing them to edit their own details (such as handle, bio, profile picture etc...).
 
@@ -30,3 +30,5 @@
 + `POST` `/api/stories/:story_id/claps` - allows user to add a clap on a story.
 + `POST` `/api/responses/:response_id/claps` - allows user to add a clap on a response.
 + `DELETE` `/api/claps/:clap_id` - allows user to delete a clap from a story or response.
+
+## `bookmarks`
