@@ -10,9 +10,9 @@
   * `Nav Header`
     * `Nav Links`
       * Sign in (modal)
-    * [Main Component]
-      * `storyTrendingIndexContainer`
-        * 4 Trending Stories
+  * [Main Component]
+    * `storyTrendingIndexContainer`
+      * 4 Trending Stories
 
   *  `/stories/:storyId`
      * [Main Component]
