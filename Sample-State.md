@@ -57,6 +57,13 @@
            bookmarker_id: 12,
            bookmarked_story_id: 3
         }
+    },
+    follows: {
+        1: {
+           id: 1,
+           follower_id: 12,
+           followed_id: 26
+        }
     }
   },
   ui: {
