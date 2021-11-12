@@ -50,6 +50,13 @@
            clappedItemId: 1,
            clappedItemType: "story"
         }
+    },
+    bookmarks: {
+        1: {
+           id: 1,
+           bookmarker_id: 12,
+           bookmarked_story_id: 3
+        }
     }
   },
   ui: {
