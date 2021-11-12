@@ -1,3 +1,5 @@
+## Medio is a social media blog where users can write, read, share and connect.
+
 # 1. Hosting on Heroku (0.5 days)
 + Deploying the app to Heroku to get a live server running.
 
